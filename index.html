@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Office Cat Mood Board</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Office Cat Mood Board</h1>
+    <p class="subtitle">Because every workday deserves accurate cat-based reporting.</p>
+
+    <section class="card">
+      <h2 id="mood-title">Current mood: Waiting for CI to pass</h2>
+
+      <div class="cat-frame">
+        <img
+          id="cat-image"
+          src="https://cataas.com/cat/gif?width=400&height=300"
+          alt="Funny cat gif"
+        />
+      </div>
+
+      <p id="mood-description" class="description">
+        Productivity level: emotionally available, technically uncertain.
+      </p>
+
+      <div class="buttons">
+        <button data-mood="default">Random Mood</button>
+        <button data-mood="bug">Found a Bug</button>
+        <button data-mood="deploy">Deploy Day</button>
+        <button data-mood="meeting">Too Many Meetings</button>
+      </div>
+    </section>
+
+    <footer>
+      <p>Powered by cats, caffeine, and questionable confidence.</p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
