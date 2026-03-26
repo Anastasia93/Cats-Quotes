@@ -13,8 +13,8 @@ const moods = {
     description: "Confidence level: dropping faster than the stack trace."
   },
   deploy: {
-    title: "Current mood: Deploy day",
-    description: "Everything is fine. Probably. Maybe. Let's not touch anything."
+    title: "Build status: suspiciously green. Noone is breathing now!",
+    description: "This feature was tested emotionally"
   },
   meeting: {
     title: "Current mood: Fourth meeting of the day",
